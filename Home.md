@@ -9,4 +9,8 @@ Welcome to the GitHub repository of my Master's Thesis about the seismic evaluat
 This GitHub is my space to store all code-based material produced and used during the assessment of the structure. To assess the structure, the following methods have been used:
 * [Out-of-plane assessment](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Out%E2%80%90of%E2%80%90plane-analysis-initial-state#out-of-plane-analysis-initial-state) in the initial, undamaged state of the building, using Jupyter Notebooks whose algorithm calculates the pushover curve of a given mechanism and applies an N2 method to verify the resistance of the structure.
 * [Pushover curve](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Pushover-curve) for the in-plane behaviour of the structure that was used to determine the limit displacement of the roof nodes of the model. (soon available)
-* Non-linear response history analysis using an equivalent frame model that features the macro elements
+* [Non-linear response history analysis](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Dynamic-analysis-initial-state) of the building in the initial state using an equivalent frame model that features the macro elements
+
+Then the building needed to be verified in the retrofitted state and the Out-of-plane assessment as well as the response-history analysis needed to be repeated. They can be found here:
+* Out-of-plane assessment of the retrofitted building with steel ties.
+* [Dynamic analysis](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Dynamic-analysis-retrofitted-state) of the retrofitted building.
