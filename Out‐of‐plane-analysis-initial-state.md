@@ -1,5 +1,5 @@
 ## Out-of-plane analysis initial state
-The assessment of the out-of-plane (OOP) behaviour of four specific OOP mechanisms in the initial, undamaged state of the building was performed using JupyterNotebooks which can be found in the folder called "OOPCalculations". To run the code, the whole folder needs to be downloaded, then the notebooks can be opened and executed using for example the Anaconda navigator.
+The assessment of the out-of-plane (OOP) behaviour of four specific OOP mechanisms in the initial, undamaged state of the building was performed using JupyterNotebooks which can be found in the folder called ["OOPCalculations_initial"](https://github.com/boenzli/Master-Thesis-2023-24/tree/main/OOPCalculations_inital). To run the code, the whole folder needs to be downloaded, then the notebooks can be opened and executed using for example the Anaconda navigator.
 
 Four mechanisms have been analysed:
 * F-mechanism of the west facade including a thrust coming from the inside vault
