@@ -1,2 +1,0 @@
-## Out-of-plane analysis
-The assessment of the out-of-plane (OOP) behaviour of four specific OOP mechanisms was performed using JupyterNotebooks which can be found in the folder called "OOPCalculations". To run the code, the whole folder needs to be downloaded, then the notebooks can be opened and executed using for example the Anaconda navigator.
