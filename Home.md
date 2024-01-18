@@ -1,8 +1,10 @@
 ## Evaluation and retrofit of the St. Lawrence Parish House in Petrinja that was damaged during the 2020 earthquakes in Croatia
 ### Master Thesis 2023/2024
-Author: Aline F Bönzli
+Author: Aline F. Bönzli
 
 Supervisors: Prof. Dr. Katrin Beyer and Dr. Igor Tomic
+
+Laboratory: EESD lab at EPFL, Switzerland
 
 Welcome to the GitHub repository of my Master's Thesis about the seismic evaluation and retrofit of the Parish House of St. Lawrence Church in Petrinja, Croatia. This historic building has been heavily damaged during the 2020 earthquakes of Petrinja. Now, the goal is to assess the building and compare the modelled behaviour to the real one during the earthquake and to design the retrofitting measures to reinforce the structure against future earthquakes.
 
