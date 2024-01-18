@@ -1,6 +1,6 @@
 ## Pushover curve
 According to the methodology proposed by EN 1998-1-1 and EN1998-3 a pushover curve is required to calculate the limit displacements of the building in each direction of solicitation. To do so, a simplified approach is applied as shown in the book "Evaluation parasismique des constructions existantes" by Lestuzzi and Badoux ([Link to the book](https://www.epflpress.org/produit/611/9782880749903/evaluation-parasismique-des-constructions-existantes)). In this approach, the pushover curve is calculated assuming rigid slabs that distribute the horizontal load between the piers and neglecting any P-$\delta$ effect. Furthermore, in this specific case, all eccentricity of the force to the centre of stiffness is neglected and a linear distribution of the drift on the total height of the piers is assumed, even in the plastic state.
-The calculations can be found in the folder with name "PushoverCurve".
+The calculations can be found in the folder with the name ["PushoverCurve"](https://github.com/boenzli/Master-Thesis-2023-24/tree/main/PushoverCurve).
 
 ### Methodology
 First, the resistance to horizontal forces of each pier needs to be defined. For flexural failure, this can be calculated as:
