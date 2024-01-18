@@ -15,4 +15,5 @@ The code and the necessary files can be found in the folder (["OpenSeesModel_ret
 * **"Parish_house_3_batch"**: This is the batch file that points to the necessary tcl files for the analysis.
 
 
+**Important note**: Once all the code is downloaded and the software is installed, the links within the code and the inputFiles need to be changed to point to the right files on your directory.
 
