@@ -11,6 +11,6 @@ This GitHub is my space to store all code-based material produced and used durin
 * [Pushover curve](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Pushover-curve) for the in-plane behaviour of the structure that was used to determine the limit displacement of the roof nodes of the model. (soon available)
 * [Non-linear response history analysis](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Dynamic-analysis-initial-state) of the building in the initial state using an equivalent frame model that features the macro elements
 
-Then the building needed to be verified in the retrofitted state and the Out-of-plane assessment as well as the response-history analysis needed to be repeated. They can be found here:
+In the second phase of the project, possible retrofitting measures have been proposed. The building needed to then be verified in the retrofitted state and the Out-of-plane assessment as well as the response-history analysis needed to be repeated. They can be found here:
 * [Out-of-plane assessment](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Out%E2%80%90of%E2%80%90plane-analysis-retrofitted-state) of the retrofitted building with steel ties.
 * [Dynamic analysis](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Dynamic-analysis-retrofitted-state) of the retrofitted building.
