@@ -1,5 +1,5 @@
  ## Dynamic analysis retrofitted state
-The content is the same as for the initial state (["OpenSeesModel_initial_state"](https://github.com/boenzli/Master-Thesis-2023-24/tree/main/OpenSeesModel_initial_state)) but has been adapted for the retrofitted state of the model.
+The content is the same as for the [initial state](https://github.com/boenzli/Master-Thesis-2023-24/wiki/Dynamic-analysis-initial-state) but has been adapted for the retrofitted state of the model.
 The code and the necessary files can be found in the folder (["OpenSeesModel_retrofitted_state"](https://github.com/boenzli/Master-Thesis-2023-24/tree/main/OpenSeesModel_retrofitted_state)) and the most important content is explained here:
 * **Folder "inputFiles"**: This is where the retrofitted model is defined. To change from uni-directional to bi-directional acceleration, the dynamic_template file needs to be changed.
 * **Folder "Tremuri_import_and_plot_functions"**: This is a set of functions written by Dr. Igor Tomic to pre and post-process the analysis.
